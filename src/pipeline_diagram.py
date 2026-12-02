@@ -45,7 +45,7 @@ def main():
         if tr != "Dropped":
             ax.annotate("", (11.6, 4.1), (11.3, y), arrowprops=dict(arrowstyle="->", lw=0.8, color="#555"))
     box(ax, 11.6, 3.2, 1.3, 1.8, "Column\nTransformer\noutput\n->\nModel\n(LR / RF /\nXGBoost)", "#fff2cc", bold=True, fs=8)
-    ax.text(6.5, 8.0, "Fig. 6. Feature-engineering pipeline (one scikit-learn Pipeline: ColumnTransformer + model)",
+    ax.text(6.5, 8.0, "Feature-engineering pipeline (one scikit-learn Pipeline: ColumnTransformer + model)",
             ha="center", fontsize=11, fontweight="bold")
     fig.savefig(ROOT / "outputs" / "figures" / "fig6_pipeline_diagram.png", dpi=200, bbox_inches="tight")
 

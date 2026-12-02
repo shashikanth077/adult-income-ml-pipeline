@@ -28,7 +28,10 @@ outputs/figures/            all figures (200 dpi)
 outputs/metrics/            eda_stats.json, train_summary.json, test_metrics.json, results_table.csv
 outputs/models/             tuned pipelines (joblib)
 experiments.csv             experiment log (one row per run)
-report/                     lab report (DOCX + PDF) and slides (PPTX)
+report/                     VGTU-format lab report (DOCX + PDF) and slides (PPTX)
+report/template/            VGTU report and slide templates used by the builders
+report/build_report_vgtu.py builds the report from outputs/ and experiments.csv
+report/build_slides_vgtu.py builds the slides from the same outputs
 ```
 
 ## How to run
@@ -43,6 +46,7 @@ python -m src.eda                       # Figs 1-5 + eda_stats.json
 python -m src.pipeline_diagram          # Fig 6
 python -m src.train                     # about 10 min on 4 CPUs; writes experiments.csv + models
 python -m src.evaluate                  # Figs 7-11 + test_metrics.json
+report/build.sh                         # report DOCX/PDF + slides (needs LibreOffice for the PDF)
 ```
 
 Everything uses `random_state=42`, so a re-run gives the same numbers (only the dates in `experiments.csv` change).

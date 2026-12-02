@@ -90,7 +90,7 @@ def figures(df: pd.DataFrame) -> list[str]:
         ax.text(b.get_x() + b.get_width() / 2, v, f"{v:,}\n({v / counts.sum():.1%})",
                 ha="center", va="bottom", fontsize=9)
     ax.set_ylim(0, counts.max() * 1.18)
-    ax.set_title("Fig. 1. Income class balance")
+    ax.set_title("Income class balance")
     ax.set_ylabel("Number of people")
     save(fig, "fig1_class_balance.png")
 
@@ -100,7 +100,7 @@ def figures(df: pd.DataFrame) -> list[str]:
         sns.histplot(df, x=col, hue=TARGET, bins=bins, stat="density", common_norm=False,
                      element="step", palette=PALETTE, ax=ax, hue_order=["<=50K", ">50K"])
         ax.set_title(f"{col} by income (density)")
-    fig.suptitle("Fig. 2. Age and hours-per-week distributions split by income", y=1.0)
+    fig.suptitle("Age and hours-per-week distributions split by income", y=1.0)
     save(fig, "fig2_age_hours_by_income.png")
 
     # 3. correlation heatmap
@@ -108,7 +108,7 @@ def figures(df: pd.DataFrame) -> list[str]:
     fig, ax = plt.subplots(figsize=(6.6, 5.4))
     sns.heatmap(num.corr(), annot=True, fmt=".2f", cmap="RdBu_r", center=0, vmin=-1, vmax=1,
                 square=True, cbar_kws={"shrink": 0.8}, ax=ax, annot_kws={"size": 8})
-    ax.set_title("Fig. 3. Correlation of numerical features")
+    ax.set_title("Correlation of numerical features")
     save(fig, "fig3_correlation_heatmap.png")
 
     # 4. income rate by education-num and marital-status
@@ -122,7 +122,7 @@ def figures(df: pd.DataFrame) -> list[str]:
     axes[1].barh(mar.index, mar.values, color=ORANGE)
     axes[1].set_xlabel("% earning >50K")
     axes[1].set_title("By marital-status")
-    fig.suptitle("Fig. 4. Share of people earning >50K", y=1.0)
+    fig.suptitle("Share of people earning >50K", y=1.0)
     save(fig, "fig4_income_rate_by_education_marital.png")
 
     # 5. capital-gain skew
@@ -135,7 +135,7 @@ def figures(df: pd.DataFrame) -> list[str]:
     axes[1].hist(np.log1p(nz), bins=40, color=ORANGE)
     axes[1].set_title("log1p(capital-gain), non-zero values only")
     axes[1].set_xlabel("log1p(capital-gain)")
-    fig.suptitle("Fig. 5. Capital-gain is zero-inflated and long-tailed", y=1.0)
+    fig.suptitle("Capital-gain is zero-inflated and long-tailed", y=1.0)
     save(fig, "fig5_capital_gain_skew.png")
     return saved
 
