@@ -1,0 +1,130 @@
+{
+  "data_version_sha256": "21e0ea2f925a00338929a8c86c27354c72ac1c79819bcca81c7d91c3d64218c2",
+  "rows": 48842,
+  "columns": 15,
+  "numerical_columns": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "categorical_columns": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "missing_count": {
+    "workclass": 2799,
+    "occupation": 2809,
+    "native-country": 857
+  },
+  "missing_pct": {
+    "workclass": 5.73,
+    "occupation": 5.75,
+    "native-country": 1.75
+  },
+  "rows_with_any_missing": 3620,
+  "class_counts": {
+    "<=50K": 37155,
+    ">50K": 11687
+  },
+  "positive_rate_pct": 23.93,
+  "duplicate_rows": 52,
+  "capital_gain_zero_pct": 91.74,
+  "capital_loss_zero_pct": 95.33,
+  "capital_gain_skew": 11.89,
+  "capital_loss_skew": 4.57,
+  "capital_gain_max": 99999,
+  "native_country_levels": 41,
+  "united_states_pct": 89.74,
+  "cardinality": {
+    "workclass": 8,
+    "education": 16,
+    "marital-status": 7,
+    "occupation": 14,
+    "relationship": 6,
+    "race": 5,
+    "sex": 2,
+    "native-country": 41
+  },
+  "cramers_v_marital_relationship": 0.488,
+  "education_vs_education_num_one_to_one": true,
+  "age_mean_by_income": {
+    "<=50K": 36.9,
+    ">50K": 44.3
+  },
+  "hours_mean_by_income": {
+    "<=50K": 38.8,
+    ">50K": 45.5
+  },
+  "positive_rate_by_sex_pct": {
+    "Female": 10.9,
+    "Male": 30.4
+  },
+  "positive_rate_married_civ_spouse_pct": 44.6,
+  "positive_rate_never_married_pct": 4.5,
+  "numeric_correlation": {
+    "age": {
+      "age": 1.0,
+      "fnlwgt": -0.077,
+      "education-num": 0.031,
+      "capital-gain": 0.077,
+      "capital-loss": 0.057,
+      "hours-per-week": 0.072
+    },
+    "fnlwgt": {
+      "age": -0.077,
+      "fnlwgt": 1.0,
+      "education-num": -0.039,
+      "capital-gain": -0.004,
+      "capital-loss": -0.004,
+      "hours-per-week": -0.014
+    },
+    "education-num": {
+      "age": 0.031,
+      "fnlwgt": -0.039,
+      "education-num": 1.0,
+      "capital-gain": 0.125,
+      "capital-loss": 0.081,
+      "hours-per-week": 0.144
+    },
+    "capital-gain": {
+      "age": 0.077,
+      "fnlwgt": -0.004,
+      "education-num": 0.125,
+      "capital-gain": 1.0,
+      "capital-loss": -0.031,
+      "hours-per-week": 0.082
+    },
+    "capital-loss": {
+      "age": 0.057,
+      "fnlwgt": -0.004,
+      "education-num": 0.081,
+      "capital-gain": -0.031,
+      "capital-loss": 1.0,
+      "hours-per-week": 0.054
+    },
+    "hours-per-week": {
+      "age": 0.072,
+      "fnlwgt": -0.014,
+      "education-num": 0.144,
+      "capital-gain": 0.082,
+      "capital-loss": 0.054,
+      "hours-per-week": 1.0
+    }
+  },
+  "figures": [
+    "fig1_class_balance.png",
+    "fig2_age_hours_by_income.png",
+    "fig3_correlation_heatmap.png",
+    "fig4_income_rate_by_education_marital.png",
+    "fig5_capital_gain_skew.png"
+  ]
+}
