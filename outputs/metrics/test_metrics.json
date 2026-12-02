@@ -1,0 +1,172 @@
+{
+  "results": {
+    "Majority class (always <=50K)": {
+      "accuracy": 0.760606681697069,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5
+    },
+    "LogReg": {
+      "accuracy": 0.8565279770444764,
+      "precision": 0.74375,
+      "recall": 0.6113013698630136,
+      "f1": 0.6710526315789473,
+      "roc_auc": 0.9125217328711752
+    },
+    "RandomForest": {
+      "accuracy": 0.8713875794220127,
+      "precision": 0.7935904399782727,
+      "recall": 0.6254280821917808,
+      "f1": 0.6995451280823558,
+      "roc_auc": 0.9242479665230728
+    },
+    "XGBoost": {
+      "accuracy": 0.877433900389424,
+      "precision": 0.780511811023622,
+      "recall": 0.6789383561643836,
+      "f1": 0.7261904761904762,
+      "roc_auc": 0.9332758173589808
+    },
+    "XGBoost (thr=0.38)": {
+      "accuracy": 0.8650338184054109,
+      "precision": 0.6998823067869753,
+      "recall": 0.7636986301369864,
+      "f1": 0.7303991811668372,
+      "roc_auc": 0.9332758173589808
+    }
+  },
+  "confusion_matrices": {
+    "LogReg": [
+      [
+        6930,
+        492
+      ],
+      [
+        908,
+        1428
+      ]
+    ],
+    "RandomForest": [
+      [
+        7042,
+        380
+      ],
+      [
+        875,
+        1461
+      ]
+    ],
+    "XGBoost": [
+      [
+        6976,
+        446
+      ],
+      [
+        750,
+        1586
+      ]
+    ],
+    "XGBoost (thr=0.38)": [
+      [
+        6657,
+        765
+      ],
+      [
+        552,
+        1784
+      ]
+    ]
+  },
+  "confusion_matrix_readings": {
+    "LogReg": "LogReg: of 100 people who really earn >50K the model finds 61 (recall) and misses 39. Of 100 people it labels >50K, 74 are right (precision). It correctly keeps 93 of 100 <=50K people in the <=50K class. Counts: TP=1428, FN=908, FP=492, TN=6930.",
+    "RandomForest": "RandomForest: of 100 people who really earn >50K the model finds 63 (recall) and misses 37. Of 100 people it labels >50K, 79 are right (precision). It correctly keeps 95 of 100 <=50K people in the <=50K class. Counts: TP=1461, FN=875, FP=380, TN=7042.",
+    "XGBoost": "XGBoost: of 100 people who really earn >50K the model finds 68 (recall) and misses 32. Of 100 people it labels >50K, 78 are right (precision). It correctly keeps 94 of 100 <=50K people in the <=50K class. Counts: TP=1586, FN=750, FP=446, TN=6976.",
+    "XGBoost (thr=0.38)": "XGBoost (thr=0.38): of 100 people who really earn >50K the model finds 76 (recall) and misses 24. Of 100 people it labels >50K, 70 are right (precision). It correctly keeps 90 of 100 <=50K people in the <=50K class. Counts: TP=1784, FN=552, FP=765, TN=6657."
+  },
+  "fairness_by_sex": {
+    "XGBoost thr=0.50": {
+      "Female": {
+        "n": 3326,
+        "actual_positive_rate": 0.11515333734215273,
+        "predicted_positive_rate": 0.07997594708358388,
+        "recall": 0.5691906005221932,
+        "precision": 0.8195488721804511
+      },
+      "Male": {
+        "n": 6432,
+        "actual_positive_rate": 0.30363805970149255,
+        "predicted_positive_rate": 0.2745646766169154,
+        "recall": 0.7004608294930875,
+        "precision": 0.7746319365798414
+      }
+    },
+    "XGBoost thr=0.38": {
+      "Female": {
+        "n": 3326,
+        "actual_positive_rate": 0.11515333734215273,
+        "predicted_positive_rate": 0.0974143114852676,
+        "recall": 0.6501305483028721,
+        "precision": 0.7685185185185185
+      },
+      "Male": {
+        "n": 6432,
+        "actual_positive_rate": 0.30363805970149255,
+        "predicted_positive_rate": 0.34592661691542287,
+        "recall": 0.7859703020993344,
+        "precision": 0.6898876404494382
+      }
+    }
+  },
+  "permutation_importance_auc_drop": {
+    "marital-status": 0.0723,
+    "capital-gain": 0.0625,
+    "age": 0.0392,
+    "education-num": 0.025,
+    "capital-loss": 0.0162,
+    "occupation": 0.015,
+    "hours-per-week": 0.0111,
+    "relationship": 0.0048,
+    "workclass": 0.0024,
+    "sex": 0.0022,
+    "race": 0.0009,
+    "native-country": 0.0008
+  },
+  "builtin_importance_top15": {
+    "cat__marital-status_Married-civ-spouse": 0.38940000534057617,
+    "cat_missing__occupation_Exec-managerial": 0.06849999725818634,
+    "hours__part_time": 0.0544000007212162,
+    "skew__log1p_capital-gain": 0.04439999908208847,
+    "num__education-num": 0.040800001472234726,
+    "cat_missing__occupation_Other-service": 0.03449999913573265,
+    "cat_missing__occupation_Prof-specialty": 0.029899999499320984,
+    "cat_missing__occupation_Farming-fishing": 0.020899999886751175,
+    "cat__relationship_Own-child": 0.02070000022649765,
+    "cat__sex_Male": 0.020400000736117363,
+    "skew__log1p_capital-loss": 0.01979999989271164,
+    "cat_missing__workclass_Self-emp-not-inc": 0.015300000086426735,
+    "cat_missing__occupation_Sales": 0.01510000042617321,
+    "cat_missing__workclass_Federal-gov": 0.012600000016391277,
+    "cat_missing__occupation_Handlers-cleaners": 0.012400000356137753
+  },
+  "logreg_coefficients_top": {
+    "has_gain": -10.203,
+    "has_loss": -5.294,
+    "occupation_Priv-house-serv": -1.769,
+    "marital-status_Never-married": -1.373,
+    "marital-status_Separated": -1.116,
+    "sex_Female": -1.015,
+    "relationship_Other-relative": -1.007,
+    "marital-status_Divorced": -0.996,
+    "occupation_Prof-specialty": 0.615,
+    "education-num": 0.698,
+    "relationship_Wife": 0.73,
+    "occupation_Exec-managerial": 0.814,
+    "marital-status_Married-civ-spouse": 1.497,
+    "marital-status_Married-AF-spouse": 2.386,
+    "log1p_capital-loss": 5.511,
+    "log1p_capital-gain": 11.006
+  },
+  "best_model": "XGBoost",
+  "threshold": 0.38
+}
