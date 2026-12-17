@@ -7,7 +7,7 @@
 
 Predicting whether an adult earns **more than 50K USD a year** from 1994 US census data. The project shows a complete, leak-free machine-learning workflow: messy data cleaning, documented feature engineering, three models compared with cross-validation, a single final test, a fairness check and a logged experiment history.
 
-> Built for *Structuring and Delivering AI Projects* (Homework 4, AI System Engineering, Vilnius Gediminas Technical University).
+> Built for *Structuring and Delivering AI Projects* (AI System Engineering, Vilnius Gediminas Technical University).
 
 ---
 
@@ -128,6 +128,6 @@ Everything uses `random_state=42`, so a re-run gives identical metrics. Only the
 
 ## Author
 
-**Shashikanth Hosur Ramegowda**, Vilnius Gediminas Technical University. Homework 4, *Structuring and Delivering AI Projects*.
+**Shashikanth Hosur Ramegowda**, Vilnius Gediminas Technical University. *Structuring and Delivering AI Projects*.
 
 Feedback and questions are welcome through GitHub issues.
